@@ -7,7 +7,7 @@
     android:layout_height="match_parent"
     tools:context=".ResultActivity"
     android:id="@+id/background_screen">
-<TextView
+    <TextView
 android:id="@+id/color_code_result_message"
 android:layout_width="match_parent"
 android:layout_height="wrap_content"
@@ -15,4 +15,18 @@ app:layout_constraintTop_toTopOf="parent"
 app:layout_constraintBottom_toBottomOf="parent"
 style="@style/text_display"
 android:textColor="@color/white"/>
-    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <Button
+        android:id="@+id/back_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Back"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="240dp"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+
